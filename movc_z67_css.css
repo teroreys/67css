@@ -1,0 +1,46 @@
+h1{
+  color: purple;
+  font-size:22pt; 
+  font-style: italic;
+}
+
+
+h1::first-letter {
+    color: silver; 
+    font-size: 120pt;
+     font-style: italic;
+    
+}
+
+
+.akapit1 {
+    font-size: 22pt;  
+}
+
+.akapit1::first-letter {
+    font-size: 116pt; 
+    color: blue;     
+}
+
+
+.akapit2 {
+    font-size: 20pt; 
+ 
+
+}
+
+.akapit2::first-letter {
+    font-size: 116pt; 
+    color: silver; 
+}
+
+.akapit3 {
+    font-size: 20pt; 
+}
+
+.akapit3::first-letter {
+    color: yellow;
+    font-size: 116pt;
+}
+
+/* Movchan Z67_css  */

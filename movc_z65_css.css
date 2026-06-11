@@ -1,0 +1,51 @@
+body {
+    background-color: silver;
+}
+
+p {
+    font-size: 11pt;
+}
+
+p:first-child {
+    font-size: 7mm;
+    font-style: italic;
+}
+
+div#pierwszy_movchan {
+    width: 760pt;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: lightblue;
+    border-radius: 13px;
+    border-color: navy;
+    border-width: 5px;
+    border-style: solid;
+    margin-bottom: 25px;
+      padding-left: 10px;
+}
+
+div#drugi_movchan {
+    width: 960pt;
+    background-color: pink;
+    border-radius: 14px;
+    border-color: black;
+    border-width: 3px;
+    border-style: solid;
+    margin-bottom: 25px; 
+      padding-left: 10px;
+}
+
+div#trzeci_movchan {
+    width: 1160pt;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: lightgreen;
+    border-radius: 13px;
+    border-color: purple;
+    border-width: 7px;
+    border-style: solid;
+    margin-bottom: 25px; 
+    padding-left: 10px;
+}
+
+/*Movchan Z65_CSS*/

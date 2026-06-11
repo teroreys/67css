@@ -1,0 +1,20 @@
+p  { 
+ color:    green; 
+ font-size:  17mm; 
+       } 
+
+body {
+    color: blue;
+    font-size: 27mm;    
+}
+
+h1 {
+    color: red;
+    font-size: 7mm;
+}
+
+h2 {
+    color: silver;
+    font-size: 6mm;
+}
+/* Movchan, Z13_CSS */

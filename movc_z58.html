@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Movchan Z58_html</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin: auto;
+            text-align: center;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        h1, p {
+            text-align: center;
+        }
+
+        pre {
+            width: 20%;
+            margin: auto;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>1) Co to są pseudoklasy?</h1>
+
+<p>
+    CSS przewiduje kilka ściśle określonych klas pozwalających na formatowanie
+    niektórych elementów dokumentu. Są to pseudoklasy.
+</p>
+
+<h1>2) Uwaga dotycząca dwukropka :</h1>
+
+<p>
+    Szalenie istotnym elementem w tej konstrukcji jest dwukropek występujący
+    pomiędzy selektorem a nazwą klasy.
+</p>
+
+<h1>3) Tabela opisująca pseudoklasy</h1>
+
+<table border="2" width="50%">
+    <tr>
+        <td>A:link</td>
+        <td>
+            Odpowiada za wygląd hiperłącza, jeżeli nie zostało ono jeszcze odwiedzone.
+        </td>
+    </tr>
+
+    <tr>
+        <td>A:visited</td>
+        <td>
+            Odpowiada za formatowanie hiperłącza już odwiedzonego.
+        </td>
+    </tr>
+
+    <tr>
+        <td>A:hover</td>
+        <td>
+            Zmienia wygląd elementów po najechaniu na nie urządzeniem wskazującym
+            (np. myszką), np. odsyłacza lub elementu DIV.
+        </td>
+    </tr>
+
+    <tr>
+        <td>A:active</td>
+        <td>
+            Pozwala nadać formatowanie elementowi po kliknięciu myszą,
+            ale przed zwolnieniem przycisku.
+        </td>
+    </tr>
+
+    <tr>
+        <td>A:focus</td>
+        <td>
+            Umożliwia formatowanie aktywnego odsyłacza zaznaczonego np.
+            klawiszem TAB.
+        </td>
+    </tr>
+
+    <tr>
+        <td>:lang</td>
+        <td>
+            Służy do formatowania wielojęzycznych dokumentów.
+        </td>
+    </tr>
+
+    <tr>
+        <td>:first-child</td>
+        <td>
+            Umożliwia określenie formatowania dla pierwszego dziecka wybranego elementu.
+        </td>
+    </tr>
+</table>
+
+<h1>4) Zastosowanie pseudoklasy :active</h1>
+
+<p>1) Można używać jako uzupełnienia definicji odnośników.</p>
+<p>2) Może poprawiać czytelność formularzy.</p>
+
+<h1>5) Przykłady kodów definiowania pseudoklas</h1>
+
+<p>
+    Stylizowanie linków nieodwiedzonych
+</p>
+
+<pre>
+a:link
+{
+    color: blue;
+}
+</pre>
+<p>
+   Stylizowanie linków odwiedzonych
+</p>
+<pre>
+a:visited
+{
+    color: purple;
+}
+</pre>
+
+<p>
+    Po najechaniu na link kolor tekstu zmieni sie w czerwony i nie bedzie podkreslenia
+</p>
+
+<pre>
+A:hover
+{
+    color: red;
+    text-decoration: none;
+}
+</pre>
+
+</body>
+</html>
+
+<!-- Movchan Z58_html -->

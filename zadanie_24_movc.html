@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 24</title>
+</head>
+<body bgcolor="808080">
+<table border="1">
+<style >h1{
+  font-weight: bold;
+}
+body{
+    font-size: 23px;
+}
+</style>
+<h1>W systemie Windows standardowo dostępne powinny być czcionki:</h1>
+<ul>
+<li>Times New Roman (szeryfowa),</li>
+<li> Arial (bezszeryfowa),</li>
+<li>Courier New (monotypiczna). </li>
+</ul>
+
+<h1>Dodatkowo z Internet Explorerem dostarczane są:</h1>
+<ul type="circle">
+        <li>Verdana,</li>
+        <li>Tahoma,</li>
+        <li>'Trebuchet MS',</li>
+        <li>Georgia.</li>
+    </ul>
+
+    <h1>Rodziny ogólne</h1>
+
+<p>Oprócz podania rodzaju czcionki wprost, możliwe jest także wpisanie rodziny ogólnej:</p>
+
+<ul type="circle">
+    <li>serif - <u>czcionka szeryfowa</u> (końcówki znaków posiadają "ozdobniki"), np.: 'Times New Roman', Georgia, Garamond, Bodoni</li>
+    <li>sans-serif - <u>czcionka bezszeryfowa</u> (końcówki znaków są proste), np.: Arial, Verdana, 'Trebuchet MS', Helvetica, Univers, Futura</li>
+    <li>monospace - <u>czcionka o stałej szerokości znaków</u> - monotypiczna (wygląda, jak pisana na maszynie), np.: Courier, 'Courier New'</li>
+    <li>cursive - <u>czcionka mająca pewne cechy pochyłej</u> (wygląda, jak pisana ręcznie)</li>
+    <li>fantasy - <u>czcionka fantazyjna</u> (dekoracyjna)</li>
+</ul>
+
+<p>UWAGA! Rodziny ogólne wykorzystuje się jako ostatnia alternatywa - jeśli użytkownik nie będzie posiadał żadnej czcionki, której nazwę wpisaliśmy wprost. Dlatego zwykle rodzinę ogólną podaje się na samym końcu listy nazw czcionek, np.:</p>
+<p><strong>Przykład</strong></p>
+<p>Temat: Trzy konkretne czcionki i jedna rodzina.</p>
+<p>body { font-family: Arial, Helvetica, Verdana, sans-serif }</p>
+<p>Taki sposób jest mocno zalecany, gdyż wtedy nawet jeśli użytkownik nie będzie posiadał żadnej z podanych czcionek, strona zostanie wyświetlona przy użyciu czcionki podobnej do zdefiniowanych, a nie domyślnej, która może zupełnie nie pasować do typografii naszej strony. Dlatego zawsze staraj się na końcu wpisywać rodzinę ogólną, do której należą czcionki, podane w pierwszej kolejności (najczęściej wykorzystuje się rodziny: serif lub sans-serif).</p>
+<p>Niestety, ponieważ w takim przypadku to przeglądarka automatycznie dobiera rodzaj czcionki, może się zdarzyć, że wybierze czcionkę, która niepoprawnie zapisuje polskie znaki (tak się właśnie stało w mojej przeglądarce z rodziną fantasy). Chociaż jeśli chodzi o rodziny podstawowe (serif, sans-serif, monospace), wszystko powinno być w porządku.</p>
+
+<table border="1" cellpadding="5" cellspacing="0">
+    <tr>
+        <th>Właściwość</th>
+        <th>Opis</th>
+        <th>Wartość</th>
+        <th>Odnosi się do</th>
+        <th>Przykład</th>
+    </tr>
+    <tr>
+        <td>font-family</td>
+        <td>Określa typ czcionki</td>
+        <td>nazwa czcionki</td>
+        <td>wszystkie elementy</td>
+        <td>{font-family: Arial}<br>Przykład: &lt;FONT style="FONT-FAMILY: Arial"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+    <tr>
+        <td>font-style</td>
+        <td>Określa styl czcionki</td>
+        <td>normal, italic, oblique</td>
+        <td>wszystkie elementy</td>
+        <td>{font-style: italic}<br>Przykład: &lt;FONT style="FONT-STYLE: italic"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+    <tr>
+        <td>font-variant</td>
+        <td>Wariant czcionek</td>
+        <td>normal (normalny), small-caps (kapitałki)</td>
+        <td>wszystkie elementy</td>
+        <td>{font-variant: small-caps}<br>Przykład: &lt;FONT style="FONT-VARIANT: small-caps"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+    <tr>
+        <td>font-weight</td>
+        <td>Określa grubość czcionki</td>
+        <td>normal, bold, bolder, lighter, 100, 200, 300, 400, 500, 600, 700, 800, 900</td>
+        <td>wszystkie elementy</td>
+        <td>{font-weight: bolder}<br>Przykład: &lt;FONT style="FONT-WEIGHT: bolder"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+    <tr>
+        <td>font-size</td>
+        <td>Określa rozmiar czcionki</td>
+        <td>xx-small, x-small, small, medium, large, x-large, xx-large, larger, smaller, punkt (pt), inch (in), centymetr (cm), piksel (px)</td>
+        <td>wszystkie elementy</td>
+        <td>{font-size: 20px}<br>Przykład: &lt;FONT style="FONT-SIZE: 20px"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+    <tr>
+        <td>Font</td>
+        <td>Zawiera w sobie wszystkie właściwości dotyczące czcionki</td>
+        <td>font-family, font-size, font-style, font-variant, font-weight, font-size</td>
+        <td>wszystkie elementy</td>
+        <td>{font: 12pt sans-serif bold italic}<br>Przykład: &lt;FONT style="FONT: 12pt sans-serif bold italic"&gt;Tekst&lt;/FONT&gt;</td>
+    </tr>
+</table>
+
+<h1>Rodziny czcionek:</h1>
+a) serif – czcionka szeryfowa (końcówki znaków posiadają „ozdobniki”) <br>
+b) sans-serif – czcionka bezszeryfowa (końcówki znaków są proste) <br>
+c) monospace – czcionka o stałej szerokości znaków – monotypiczna (wygląda, jak pisana na maszynie)<br>
+d) cursive – czcionka mająca pewne cechy pochyłej (wygląda, jak pisana ręcznie)<br>
+e) fantasy– czcionka fantazyjna (dekoracyjna)<br>
+
+W jaki sposób deklarujemy krótko (zasady):<br>
+Aby zrobić to poprawnie i zwięźle, trzymamy się schematu:<br>
+właściwość: konkretna_czcionka, rodzina_ogólna;<br>
+<u>Przykład:</u><br>    
+<textarea rows="1" cols="50">body { font-family: 'Courier New', Courier, monospace; }</textarea>
+<h1>Wyrównanie tekstu</h1>
+<ol>
+        <li>Do prawej</li>
+        <li>Do lewej</li>
+        <li>Wyśrodkowane</li>
+        <li>Wyjustowane</li>
+    </ol>
+<u><b>Składnia reguły:</b></u><br>
+ selektor {text-align: wyrównanie;} <br>
+Wyraz selektor ma zastosowanie do elementów blokowych.<br>
+wyrównanie:<br>
+ "left" - wyrównanie tekstu do lewego marginesu (domyślnie)<br>
+ "right" - wyrównanie tekstu do prawego marginesu<br>
+ "center" - wyśrodkowanie<br>
+ "justify" - wyrównanie do obu marginesów jednocześnie (justowanie)<br>
+
+ <h1>Kolor tekstu</h1>
+Składnia reguły: <br>
+ selektor {color: kolor;}<br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+Natomiast jako kolor należy podać definicję koloru.<br>
+Dzięki temu poleceniu można ustalić dowolny kolor tekstu.<br><br>
+Przykład:<br>
+kolor #c0c0c0; (silver)<br>
+kolor #800000; (maroon)<br>
+kolor #ff0000; (red)<br>
+kolor #800080; (purple)<br>
+kolor #008000; (green)<br>
+kolor #ffff00; (yellow)<br>
+kolor #000080; (navy)<br><br>
+
+Kolor można formatować w CSS w różny sposób:<br>
+a) Selektor {color: nazwa koloru HTML (pierwsza kolumna w tabeli) }<br>
+b) Selektor {color: #6 znaków kodu hexa RGB (druga kolumna w tabeli) }<br>
+<h1>Dekoracja teksu</h1>
+Tekst można „udekorować” w sposób następujący:<br>
+<ol type="a">
+    <li>Podkreślić - (underline)</li>
+    <li>Przekreślić - (line-through)</li>
+    <li>Nadkreślić - (overline)</li>
+    <li>Można dodać migotanie tekstu (tylko Netspace/Mozilla/Opera) – (blink)</li>
+</ol>
+
+Składnia reguły:<br>
+selektor {text-decoration: dekoracja;}<br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br><br>
+
+Dekoracja:<br>
+
+ "none" - bez zmian czyli tekst bez podkreśleń, przekreśleń itp.<br>
+ "underline" - podkreślenie <br>
+ "line-through" - przekreślenie<br>
+ "overline" - nadkreślenie<br>
+ "blink" - migotanie tekstu (tylko Netscape/Mozilla/Opera)<br>
+ <ul>
+    <li>normal - czcionka normalna (podstawowa)</li>
+        <li>italic - czcionka pochylona (jeżeli niedostępna, automatycznie wybierany jest styl oblique)</li>
+            <li>oblique - również czcionka pochylona (podobna jak poprzednio) /li>
+ </ul>
+<h1>Wariant czcionki</h1>
+<ol>
+<li>normal - czcionka normalna (podstawowa)</li>
+<li>small-caps - kapitaliki</li>
+</ol>
+"kapitaliki", czyli tekst napisany wielkimi literami, lecz czcionką o wielkości małych liter.
+
+<h1>Grubość czcionki</h1>
+<ol>
+<li>normal - czcionka normalna (podstawowa)</li>
+<li>bold - czcionka pogrubiona</li>
+<li>100, 200, 300, 400 (odpowiednik "normal"), 500, 600, 700 (odpowiednik "bold"), 800,
+900 - każdy następny numer wskazuje wagę czcionki przynajmniej tak samo
+wytłuszczonej jak dla poprzedniej wartości w sekwencji</li>
+</ol>
+Niektóre rodziny czcionek mogą nie posiadać wszystkich dziewięciu stopni wytłuszczenia.<br>
+Wiele posiada tylko wartości "normal" i "bold".
+
+<h1>Rozmiar czcionki </h1>
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <td valign="top">
+            <ul style="list-style-type: disc;">
+                <li>xx-small &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - najmniejsza</li>
+                <li>x-small &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - mniejsza</li>
+                <li>small &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - mała</li>
+                <li>medium &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - średnia</li>
+                <li>large &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - duża</li>
+                <li>x-large &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - większa</li>
+                <li>xx-large &nbsp;&nbsp;&nbsp;&nbsp; - największa</li>
+            </ul>
+        </td>
+
+        <td valign="top">
+            Z użyciem różnych jednostek
+            <ul style="list-style-type: disc;">
+                <li>rozmiar 0.5cm</li>
+                <li>rozmiar 4mm</li>
+                <li>rozmiar 0.25in</li>
+                <li>rozmiar 10pt</li>
+                <li>rozmiar 1pc</li>
+                <li>rozmiar 15px</li>
+                <li>rozmiar 1em</li>
+                <li>rozmiar 2ex</li>
+            </ul>
+        </td>
+    </tr>
+</table>
+<h1>Transformacja tekstu</h1>
+
+Składnia reguły: <br>
+ selektor {text-transform: transformacja;}<br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+transformacja:<br>
+ "none" - bez zmian<br>
+ "capitalize" - zamiana pierwszych liter wszystkich wyrazów na wielkie<br>
+ "uppercase" - zamiana wszystkich liter na wielkie<br>
+ "lowercase" - zamiana wszystkich liter na małe<br>
+
+ <h1>Wcięcie tekstu </h1>
+ Składnia reguły:<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selektor {text-indent: wcięcie;}<br>
+Wyraz selektor ma zastosowanie do elementów blokowych.<br><br>
+
+<u>wcięcie:</u><br>
+&nbsp;&nbsp;należy podać konkretną wielkość, używając jednostek miary:<br>
+&nbsp;&nbsp;piksele&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- px<br>
+&nbsp;&nbsp;punkty edytorskie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- pt<br>
+&nbsp;&nbsp;wysokość litery "x"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- ex<br>
+&nbsp;&nbsp;wysokość aktualnej czcionki&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- em<br>
+&nbsp;&nbsp;centymetry lub milimetry&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- cm, mm<br>
+&nbsp;&nbsp;części dziesiętne centymetra pisane z kropką np.: 0.5cm<br>
+&nbsp;&nbsp;cale&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- in (1in=2.54cm)<br>
+&nbsp;&nbsp;procent wielkości nadrzędnej&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- %br>
+
+<h1>Odstęp między wierszami</h1> <!--1-->
+
+Składnia reguły:<br>
+&nbsp;&nbsp;selektor {line-height: odstęp;}<br>
+<br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+<br>
+<u>odstęp:</u><br>
+&nbsp;&nbsp;należy podać konkretną wielkość, używając jednostek miary:<br>
+&nbsp;&nbsp;piksele&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- px<br>
+&nbsp;&nbsp;punkty edytorskie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- pt<br>
+&nbsp;&nbsp;wysokość litery "x"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- ex<br>
+&nbsp;&nbsp;wysokość aktualnej czcionki&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- em<br>
+&nbsp;&nbsp;centymetry lub milimetry&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- cm, mm<br>
+&nbsp;&nbsp;części dziesiętne centymetra pisane z kropką np.: 0.5cm<br>
+&nbsp;&nbsp;cale&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- in (1in=2.54cm)<br>
+&nbsp;&nbsp;procent wielkości nadrzędnej &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-%
+&nbsp;&nbsp;"normal"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- przywraca wartość domyślną
+
+
+<h1>Odstęp miedzy wyrazami</h1> <!--2-->
+
+Składnia reguły:<br>
+&nbsp;&nbsp;selektor {word-spacing: odstęp;}<br><br>
+
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+<br>
+<u>odstęp:</u><br>
+&nbsp;&nbsp;należy podać konkretną wielkość, używając jednostek miary:<br>
+&nbsp;&nbsp;piksele&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- px<br>
+&nbsp;&nbsp;punkty edytorskie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- pt<br>
+&nbsp;&nbsp;wysokość litery "x"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- ex<br>
+&nbsp;&nbsp;wysokość aktualnej czcionki&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- em<br>
+&nbsp;&nbsp;centymetry lub milimetry&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- cm, mm<br>
+&nbsp;&nbsp;części dziesiętne centymetra pisane z kropką np.: 0.5cm<br>
+&nbsp;&nbsp;cale&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- in (1in=2.54cm)<br>
+&nbsp;&nbsp;"normal"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- przywraca wartość domyślną
+
+<h1>Odstęp między literami </h1><!--3-->
+Składnia reguły:<br>
+&nbsp;&nbsp;selektor {letter-spacing: odstęp;}<br>
+<br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+<br>
+<u>odstęp:</u><br>
+
+&nbsp;&nbsp;należy podać konkretną wielkość, używając jednostek miary:<br>
+&nbsp;&nbsp;piksele&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- px<br>
+&nbsp;&nbsp;punkty edytorskie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- pt<br>
+&nbsp;&nbsp;wysokość litery "x"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- ex<br>
+&nbsp;&nbsp;wysokość aktualnej czcionki&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- em<br>
+&nbsp;&nbsp;centymetry lub milimetry&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- cm, mm<br>
+&nbsp;&nbsp;części dziesiętne centymetra pisane z kropką np.: 0.5cm<br>
+&nbsp;&nbsp;cale&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- in (1in=2.54cm)<br>
+&nbsp;&nbsp;"normal"&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- przywraca wartość domyślną
+<h1>Łączenie własności czcionek i tekstu</h1>
+Prawidłowa kolejność wartości atrybutów:<br>
+1. font-style<br>
+2. font-variant<br>
+3. font-weight<br>
+4. font-size (po tym ukośnik „/”; bezpośrednio przed „line-height”)<br>
+5. line-height<br>
+6. font-family<br><br>
+Składnia reguły:<br>
+ &nbsp;&nbsp;selektor {font: wartości atrybutów;}<br><br>
+Wyraz selektor ma zastosowanie do wszystkich elementów.<br>
+Jako wartości atrybutów wpisać należy zgodnie z podaną poniżej kolejnością, oddzielając<br>
+spacjami, konkretne wartości, które opisują poszczególne atrybuty czcionek i tekstu.<br>
+Można niektóre pominąć.<br><br>
+ wartości atrybutów:<br>
+font-style<br>
+font-variant
+font-weight<br>
+font-size<br>
+ line-height<br>
+ font-family<br><br>
+Dzięki temu poleceniu można w jednym miejscu zebrać atrybuty dotyczące czcionek i<br>
+tekstu. Pomiędzy font-size, a line-height należy wstawić ukośnik (bezpośrednio przed<br>
+line-height).<br><br>
+Przykład:<br>
+Po wpisaniu na przykład takiej reguły w arkuszu CSS:<br>
+p {font: italic small-caps bold 14px /1cm Arial, Helvetica, Verdana, sans-serif;}<br>
+</body>
+</html>
+<!-- Bohdan Movchan -->

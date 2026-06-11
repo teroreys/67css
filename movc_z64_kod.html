@@ -1,0 +1,108 @@
+<html> 
+<head> 
+<META charset="utf-8" autor="Bohdan Movchan">
+</head>
+<title>Movchan Z64_kod</title>
+<body bgcolor="808080"> 
+<h1 align="center">Kod HTML+CSS</h1>
+<textarea name="html+CSS" id="html+CSS" rows="96" cols="145" style="width: 80%; display: block; margin: 0 auto;">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" >
+    <title>Movchan Z64</title>
+    <style>
+        h1 {font-size: 60px;}
+        p{ font-size: 30px;}
+
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin: auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            vertical-align: top;
+            text-align: left;
+        }
+        th {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+   <h1> Teoria zawiera: </h1>
+<p>
+1)tabelę zaokrąglenie narożników obszarów bloków np. DIV, <br>
+2)zastosowanie oraz uwagi dotyczące zaokrąglania narożników,<br>
+3)przykład z instrukcji,<br>
+4)opis w jaki sposób centrujemy DIVy.<br>
+</p>
+
+</head>
+<body>
+
+<table>
+    <tr>
+        <th colspan="2">Zaokrąglenie narożników obszarów bloków np. DIV</th>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie górnego-lewego narożnika:</td>
+        <td class="code">selektor { border-top-left-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie górnego-prawego narożnika:</td>
+        <td class="code">selektor { border-top-right-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie dolnego-prawego narożnika:</td>
+        <td class="code">selektor { border-bottom-right-radius: zaokrąglenie }</td>
+    </tr>
+    <tr>
+        <td>Zaokrąglenie dolnego-lewego narożnika:</td>
+        <td class="code">selektor { border-bottom-left-radius: zaokrąglenie }</td>
+    </tr>
+</table>
+
+
+ <h2>Zastosowanie:</h2>
+We wszystkich przypadkach selektorem może być dowolny znacznik, np. <br>
+<ul>
+<li> p – akapit </li><br>
+<li> h1 –nagłówek </li> <br>
+<li> div –blok  </li><br>
+Natomiast "zaokrąglenie" określa promień wyrażony w jednostkach długości albo w<br>
+procentach (względem obszaru obramowania - zobacz: Model pudełkowy). Możliwe jest tutaj <br>
+podanie: <br>
+<li> jednej wartości - zaokrąglenie symetryczne </li><br>
+<li> dwóch wartości - pierwsza określa poziomy promień ćwiartki elipsy zaokrąglenia, a <br>
+druga - pionowy</li> <br>
+</ul>
+Zaokrąglone narożniki to bardzo ciekawy efekt wizualny, który może zwiększyć estetykę <br>
+strony. Co ciekawe, element wcale nie musi mieć obramowania, aby miał zaokrąglone <br>
+narożniki. Wystarczy jeśli będzie miał ustalone jakieś tło, aby efekt był widoczny na ekranie. <br>
+Ale uwaga: tekst wewnątrz elementu nie zostanie zawinięty do zaokrąglonych rogów. Jeśli<br>
+promień zaokrąglenia będzie zbyt duży, tekst wyjdzie na zewnątrz. <br>
+Przykład: <br>
+<pre style="font-size: 25px;">border-top-right-radius: 10px</pre>
+
+<h2>CENTROWANIA bloku DIV </h2>
+<p>W definicja CSS bloku DIV należy wpisać:
+<pre style="font-size: 25px;"> margin-left: auto;</pre>
+<pre style="font-size: 25px;"> margin-right: auto;</pre>
+</p>
+
+
+</body>
+</html>
+</textarea>
+</body>
+</html>
+<!-- Movchan Z64_KOD -->

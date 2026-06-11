@@ -1,0 +1,175 @@
+<html> 
+<head> 
+<META charset="utf-8" autor="Bohdan Movchan">
+</head>
+<title>Zadanie 25 Kod</title>
+<body bgcolor="808080"> 
+<h1 align="center">Kod HTML</h1>
+<textarea name="html" id="html" rows="85" cols="145">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Właściwości czcionek Movchan</title>
+    <link rel="stylesheet" href="zadanie_25_movc.css">
+</head>
+<body bgcolor="808080">
+    <div id="dane_ucznia">Bohdan Movchan 1P, układ 4</div>
+    <div class="tytul_akapitu">Akapit 1 - do prawej</div>
+    <div class="opisy">
+        rodzina czcionki 1 (patrz tabela) czyli -> <b>serif</b><br>
+        kolory tekstu (patrz tabela) czyli -> <b>Odcienie koloru pomaranczowego</b><br>
+        dekoracja tekstu 3 (jedno zdanie) czyli -> <b>Nakreslenie (overline)</b><br>
+        styl czcionek 2 (jedno zdanie) czyli -> <b>italic (kursywa)</b><br>
+        wariant czcionki -> <b>kapitaliki, jedno zdanie w tekście</b><br>
+        grubości czcionek:
+        <ul>
+            <li>jedno zdanie w tekście 500</li>
+            <li>jedno zdanie w tekście 600</li>
+            <li>jedno zdanie w tekście 700</li>
+        </ul>
+        rozmiary czcionek:
+        <ul>
+            <li>jedno zdanie w tekście 3 (np. medium)</li>
+            <li>jedno zdanie w tekście 4 (np. large)</li>
+            <li>jedno zdanie w tekście 7 (np. xx-large)</li>
+        </ul>
+        transformacja tekstu: jedno zdanie w tekście ma być wyświetlane dużymi literami<br>
+        wcięcia tekstu: 28 mm<br>
+        odstępy między wierszami: 2 cm<br>
+        odstępy między wyrazami: 10 px<br>
+        odstępy między literami: 2 ex<br>
+        <hr>
+        Realizacja akapitu 1 (Informatyka)
+    </div>
+
+    <p id="akapit1_movchan">
+        <z1_movchan>Informatyka to dziedzina nauki zajmująca się przetwarzaniem informacji.</z1_movchan>
+        <z2_movchan>Podstawowym narzędziem pracy programisty jest edytor kodu oraz kompilator.</z2_movchan>
+        <z3_movchan>Znajomość sieci komputerowych pozwala na budowanie bezpiecznych systemów wymiany danych.</z3_movchan>
+    </p>
+
+    <hr>
+
+    <div class="tytul_akapitu">Akapit 2 - centrowany</div>
+    <div class="opisy">
+        rodzina czcionki 2 (patrz tabela) czyli -> <b>sans-serif</b><br>
+        kolory tekstu (patrz tabela) czyli -> <b>Odcienie koloru zielonego</b><br>
+        dekoracja tekstu 2 (jedno zdanie) czyli -> <b>Przekreslenie (line-through)</b><br>
+        styl czcionek 3 (jedno zdanie) czyli -> <b>oblique (pochylenie)</b><br>
+        wariant czcionki -> <b>kapitaliki, jedno zdanie w tekście</b><br>
+        grubości czcionek:
+        <ul>
+            <li>jedno zdanie w tekście 300</li>
+            <li>jedno zdanie w tekście 600</li>
+            <li>jedno zdanie w tekście 800</li>
+        </ul>
+        rozmiary czcionek:
+        <ul>
+            <li>jedno zdanie w tekście 16 px</li>
+            <li>jedno zdanie w tekście 0.2 in</li>
+            <li>jedno zdanie w tekście 1.5 em</li>
+        </ul>
+        transformacja tekstu: każde nowe słowo zaczynało się z dużej litery<br>
+        wcięcia tekstu: 3 cm<br>
+        odstępy między wierszami: 20 mm<br>
+        odstępy między wyrazami: 10 pt<br>
+        odstępy między literami: 0.25 cm<br>
+        <hr>
+        Realizacja akapitu 2 (Informatyka)
+    </div>
+
+    <p id="akapit2_movchan">
+        <z4_movchan>Algorytmy są instrukcjami krok po kroku, które rozwiązują problemy obliczeniowe.</z4_movchan>
+        <z5_movchan>Bazy danych umożliwiają gromadzenie i szybkie wyszukiwanie ogromnych ilości rekordów.</z5_movchan>
+        <z6_movchan>Sztuczna inteligencja to prężnie rozwijająca się gałąź technologii w dzisiejszym świecie.</z6_movchan>
+    </p>
+
+</body>
+</html>
+<!--Bohdan Movchan-->
+</textarea>
+
+<h1 align="center">Kod CSS</h1>
+<textarea name="CSS" id="CSS" rows="78" cols="145">
+#dane_ucznia {
+    color: #FF0000;
+    font-size: 1cm;
+    text-align: center;
+}
+
+.tytul_akapitu {
+    color: #0000FF;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+p#akapit1_movchan {
+    text-align: right;
+    font-family: serif; 
+    text-indent: 28mm;
+    line-height: 2cm;
+    word-spacing: 10px;
+    letter-spacing: 2ex;
+}
+
+z1_movchan {
+    color: lightsalmon; 
+    text-decoration: overline; 
+    font-weight: 500;
+    font-size: large;
+    font-variant: small-caps; 
+}
+
+z2_movchan {
+    color: coral;
+    font-style: italic; 
+    font-weight: 600;
+    font-size: medium; 
+    text-transform: uppercase; 
+}
+
+z3_movchan {
+    color: tomato;
+    font-variant: small-caps; 
+    font-weight: 700;
+    font-size: xx-large;
+}
+
+p#akapit2_movchan {
+    text-align: center;
+    font-family: sans-serif;
+    text-indent: 3cm;
+    line-height: 20mm;
+    word-spacing: 10pt;
+    letter-spacing: 0.25cm;
+}
+
+z4_movchan {
+    color: #006400; 
+    text-decoration: line-through; 
+    font-style: oblique;
+    font-weight: 300;
+    font-size: 16px; 
+}
+
+z5_movchan {
+    color: #228B22;
+    font-weight: 600;
+    font-size: 0.2in; 
+    text-transform: capitalize; 
+}
+
+z6_movchan {
+    color: #32CD32;
+    font-style: oblique;
+    font-variant: small-caps;
+    font-weight: 800;
+    font-size: 1.5em; 
+}
+/* Bohdan Movchan */
+</textarea>
+</body>
+</html>
+<!-- Bohdan Movchan -->

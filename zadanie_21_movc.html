@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 21</title>
+</head>
+<body bgcolor="808080">
+<table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+        <tr>
+            <th width="20%">Pojęcie</th>
+            <th>Znaczenie pojęcie uzupełnia uczeń</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr height="40">
+            <td>Co znaczy skrót ID?</td>
+            <td>Dotychczas opisane selektory pozwalały na przypisanie danego formatowania wszystkim elementom odpowiadającym użytemu selektorowi</td>
+        </tr>
+        <tr height="40">
+            <td>Jaki jest cel stosowania ID?</td>
+            <td>Jeśli chemy zróżnicowanie podobnych elementów można uzyskać: stosując identyfikator — ID. </td>
+        </tr>
+        <tr height="40">
+            <td>Jakie jest znaczenie znaku #</td>
+            <td>Przed definiowaniem identyfikatora występuje znak #. Wywołanie identyfikatora to id="nazwa zdefiniowanego w CSS identyfikatora" czyli: Odpowiedni wpis składa się z selektora, do którego planujemy przypisać identyfikator, oraz z nazwy poprzedzonej znakiem #.</td>
+        </tr>
+        <tr height="60">
+            <td>Jak następuje wywołanie ID (wraz z wytłumaczeniem)?</td>
+            <td>
+              Przykład -> Użycie ID<br>
+Definiowanie ID w arkuszu styli.<br>
+p<br>
+{<br>
+color:green;<br>
+font-size:14pt;<br>
+}<br>
+p#pochyly<br>
+{<br>
+font-style:italic;<br>
+font-size:20pt;<br>
+}<br>
+Użycie:
+<р>Blok tekstu o kolorze zielonym i czcionce 14pt</р><br>
+<р id="pochyly">Blok tekstu o kolorze zielonym i czcionce 20pt</р><br>
+<р>Blok tekstu o kolorze zielonym i czcionce 14pt</р><br>
+
+            </td>
+        </tr>
+        <tr height="80">
+            <td>Uwagi na temat stosowania ID (trzy) konieczne wyliczenia.</td>
+            <td>
+              Uwagi na temat ID: <br>
+<ul type="disc">
+<li>Różnica między id a class -> Identyfikator może wystąpić tylko raz w całym
+dokumencie, natomiast klasę można powielać do woli.</li>
+<li>Podobnie jak klasy, identyfikatorów, możemy używać tyle razy, ile razy uznamy to za
+konieczne. Działanie takie jest błędem, ale nie wpływa na poprawność działania
+strony.</li>
+<li>Elementy oznaczone ID muszą być unikatowe, tzn., że na jednej stronie może
+wystąpić tylko 1 element z takim ID. Jeśli nie mamy pewności, czy element wystąpi
+więcej niż raz to możemy bez obaw użyć 'class', które może być przypisane do
+nieskończenie wielu elementów na stronie.</li>
+</ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
+<!-- Bohdan Movchan -->

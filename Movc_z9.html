@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+
+<head>
+    <meta charset="utf-8" autor="Bohdan Movchan 1P">
+    <title>Movchan, Z9_HTML</title>
+    <style>
+        li { font-size: 30px; }
+        p { font-size: 28px; }
+    </style>
+</head>
+
+<body bgcolor="808080" style="font-family: Arial;">
+    <ol type="1">
+        <li>
+            <p><b>Składnia teoretyczna  otoczony ramką (może być tabela jedno komórkowa, konieczne wcięcia).</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        <head>
+                            (...)
+                            <link rel="Stylesheet" type="text/css" href="style.css" />
+                            (...)
+                        </head>
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Gdzie wstawiany jest styl zewnętrzny, jaki znacznik jest za to odpowiedzialny oraz ile razy może on
+                występować w dokumencie, jako podłączenie stylu CSS?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        Styl zewnętrzny wstawiany jest w nagłówku dokumentu HTML, czyli w sekcji &lt;head&gt;.<br>
+                        Za jego podłączenie odpowiada znacznik &lt;link&gt;.<br>
+                        Znacznik ten może występować wielokrotnie w dokumencie HTML.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Jak jest najprostsza forma wstawiania stylu zewnętrznego  otoczony ramką (może być tabela jedno
+                komórkowa?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        &lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Ile arkuszy styli może być dołączanych do jednego dokumentu HTML oraz jaka zasada musi być zachowana
+                przy większej ilości dołączanych styli?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        Można dołączyć dowolną liczbę zewnętrznych arkuszy styli.<br>
+                        Każdy arkusz musi być dołączony jako osobny znacznik &lt;link&gt;.<br>
+                        Należy zachować odpowiednią kolejność ich podłączania.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Co się dzieje w przypadku konfliktów? Przez konflikt rozumiemy, gdy te same style są definiowane w
+                różnych arkuszach styli podłączone do tego samego arkusza.</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        W przypadku konfliktów ważniejsze są deklaracje z arkusza stylów, który został dołączony
+                        później.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Jak są tworzone i edytowane pliki arkuszy z użyciem edytora tekstowego?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        Zewnętrzny arkusz stylów jest zwykłym plikiem tekstowym.<br>
+                        Do jego tworzenia i edytowania wystarczy zwykły edytor tekstu.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Jak są tworzone i edytowane pliki arkuszy z użyciem specjalnego edytora CSS?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        Pliki CSS mogą być również tworzone i edytowane za pomocą specjalnych edytorów CSS,
+                        które ułatwiają pisanie kodu.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Jakie rozszerzenie posiada plik będący zewnętrznym arkuszem styli?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        Plik zewnętrznego arkusza stylów musi posiadać rozszerzenie <b>.css</b>.
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Jakie są zalety zewnętrznego arkusza styli (dwie – z użyciem wyliczenia)?</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        <ul>
+                            <li><b>Wszystkie strony serwisu mogą mieć wspólne cechy wyglądu</b></li>
+                            <li><b>Zmiany wyglądu można wykonać w jednym pliku CSS</b></li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+        </li>
+
+        <li>
+            <p><b>Uwagi na temat pisania w CSS.</b></p>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
+                        <b>Należy pamiętać o poprawnej składni CSS, średnikach, nawiasach klamrowych
+                        oraz prawidłowym zapisie jednostek, np. 16px.</b>
+                    </td>
+                </tr>
+            </table>
+        </li>
+    </ol>
+</body>
+
+</html>
+<!-- Movchan, Z9_HTML -->

@@ -1,0 +1,38 @@
+p {
+	color: red;
+	font-size: 2cm;
+}
+A {
+	font-size: 18pt;
+	text-decoration: none;
+}
+
+a {
+	font-size: xx-large;
+	margin: 0;
+	text-align: center;
+	display: block;
+}
+
+a:link {
+	color: blue;
+}
+
+a:visited {
+	color: green;
+}
+
+a:hover {
+	color: red;
+	text-decoration: underline;
+}
+div.first {
+	color: blue;
+	font-size: 18mm;
+}
+
+div.secound{
+	color: green;
+	font-size: 22mm;
+}
+/* Movchan Z58_css */

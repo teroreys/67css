@@ -1,0 +1,40 @@
+p#pogrubienie_movchan {
+    font-size: 32px;
+    color: #825CCE;
+    font-weight: bold;
+}
+
+p#pochylona_movchan {
+    font-size: 37pt;
+    color: #E6C06A;
+    font-style: italic;
+}
+
+p#index_gorny_movchan {
+    font-size: 1.2cm;
+    color: #968E1A;
+    vertical-align: super;
+}
+
+p#index_dolny_movchan {
+    font-size: 1.9cm;
+    color: rgb(20%, 95%, 89%);
+    vertical-align: sub;
+}
+
+p#mono_movchan {
+    font-size: 42px;
+    color: #16DE6A;
+    font-family: monospace;
+}
+
+p#powiekszenie_movchan {
+    color: #503E9C;
+    font-size: 150%;
+}
+
+p#pomniejszenie_movchan {
+    color: rgb(71%, 64%, 22%);
+    font-size: 75%;
+}
+/* Bohdan Movchan */

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl-PL"> 
+<head> 
+<META charset="utf-8" autor="Bohdan Movchan 1P">
+    <title>Movchan, Z4_HTML</title> 
+<body>
+<h1 align="center"><b>Sposoby podłączania styli do strony (skrócone zestawienie).</b></h1>
+<h2 align="center"><b>1)Zewnętrzny arkusz stylów. </b></h2>
+<p align="center"><textarea rows="4" cols="105">
+<head> 
+<link rel="Stylesheet" type="text/css" href="style.css" /> 
+</head> 
+</textarea>
+<h1 align="center"><b>2)Styl lokalny inaczej: (styl wpisany, liniowy, linijkowy, w linii)  czyli dopisanie arkusza do wybranego bloku treści strony.</b></h1>
+<p align="center"><textarea rows="1" cols="105">
+    <selektor style="cecha1: wartość1; cecha2: wartość2...">...</selektor> 
+</textarea>
+<h1 align="center"><b>3)Wewnętrzny arkusz stylów.</b></h1> 
+<p align="center"><textarea rows="6" cols="105">
+    <head> 
+<style type="text/css"> 
+    selektor1 { cecha: wartość; cecha2: wartość2... } 
+    selektor2 { cecha: wartość; cecha2: wartość2... } 
+</style> 
+</head> 
+</textarea>
+</p>
+
+<h1 align="center"><b>4)Alternatywny arkusz stylów. </b></h1> 
+<p align="center"><textarea rows="5" cols="105">
+<head> 
+    <link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna" /> 
+    <link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1" /> 
+    <link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2" /> 
+</head> 
+</textarea>
+</p>
+<h1 align="center"><b>5)Import arkusza stylów.</b></h1> 
+<p align="center"><textarea rows="3" cols="105">
+<style type="text/css"> 
+@import url(adres zewnętrznego arkusza stylów); 
+</style>
+</textarea>
+</p>
+</body>
+</html>
+<!-- Movchan, Z4_HTML -->

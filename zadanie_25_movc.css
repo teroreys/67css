@@ -1,0 +1,77 @@
+#dane_ucznia {
+    color: #FF0000;
+    font-size: 1cm;
+    text-align: center;
+}
+
+.tytul_akapitu {
+    color: #0000FF;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+p#akapit1_movchan {
+    text-align: right;
+    font-family: serif; 
+    text-indent: 28mm;
+    line-height: 2cm;
+    word-spacing: 10px;
+    letter-spacing: 2ex;
+}
+
+z1_movchan {
+    color: lightsalmon; 
+    text-decoration: overline; 
+    font-weight: 500;
+    font-size: large;
+    font-variant: small-caps; 
+}
+
+z2_movchan {
+    color: coral;
+    font-style: italic; 
+    font-weight: 600;
+    font-size: medium; 
+    text-transform: uppercase; 
+}
+
+z3_movchan {
+    color: tomato;
+    font-variant: small-caps; 
+    font-weight: 700;
+    font-size: xx-large;
+}
+
+p#akapit2_movchan {
+    text-align: center;
+    font-family: sans-serif;
+    text-indent: 3cm;
+    line-height: 20mm;
+    word-spacing: 10pt;
+    letter-spacing: 0.25cm;
+}
+
+z4_movchan {
+    color: #006400; 
+    text-decoration: line-through; 
+    font-style: oblique;
+    font-weight: 300;
+    font-size: 16px; 
+}
+
+z5_movchan {
+    color: #228B22;
+    font-weight: 600;
+    font-size: 0.2in; 
+    text-transform: capitalize; 
+}
+
+z6_movchan {
+    color: #32CD32;
+    font-style: oblique;
+    font-variant: small-caps;
+    font-weight: 800;
+    font-size: 1.5em; 
+}
+/* Bohdan Movchan */
